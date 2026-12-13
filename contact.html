@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact · Édition Cérébrale</title>
+<meta name="claude:search" content="Page de contact d'une maison d'édition haïtienne : formulaire avec objet (question, manuscrit, commande, presse), coordonnées et bouton WhatsApp. Le message préparé s'envoie par e-mail ou par WhatsApp. Blanc, bleu royal et rouge. Formulaire de contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Montserrat:wght@500;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1638);--mist:light-dark(#fbf0f2,#1c1745);--rose:light-dark(#f7dfe4,#2b1d55);--lilas:light-dark(#eef0ff,#16245a);--ink:light-dark(#1b2233,#e8ecf6);--soft:light-dark(#4a5470,#b7c0da);--blue:#1e45b8;--navy:#0f2266;--red:#d20a11;--line:light-dark(#ecdde3,#2c3570);--field:light-dark(#fff,#0f1d47)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Roboto,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;font-weight:600;line-height:1.12;margin:0 0 .5em}
+.serif{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:600}
+.vague{display:block;width:100%;height:60px}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;border-radius:999px;border:0;background:var(--red);color:#fff;font:600 16px Montserrat,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#b00008}
+:focus-visible{outline:3px solid #ffb000;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px;flex-wrap:wrap}
+header img{height:46px;width:auto;display:block}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav a{padding:10px 16px;border-radius:999px;text-decoration:none;font:600 15px Montserrat,sans-serif}
+nav a[aria-current]{color:var(--blue);background:var(--mist)}
+.plate{display:inline-block;border-radius:18px;padding:4px 8px;background:light-dark(transparent,#fff)}
+</style>
+<header>
+  <div class="wrap">
+    <a href="index.html" class="plate" aria-label="Édition Cérébrale, accueil"><img src="logo.webp" alt="Édition Cérébrale" width="95" height="46"></a>
+    <nav aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="fondatrice.html">La fondatrice</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.contact{padding:52px 0 40px;background:radial-gradient(30% 40% at 6% 8%,var(--rose) 0 60%,transparent 61%)}
+.contact h1{font-size:clamp(32px,4.2vw,48px)}
+.contact .intro{color:var(--soft);max-width:56ch;margin:0 0 36px}
+.grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px;align-items:start}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.full{grid-column:1/-1}
+label{font:600 15px Montserrat,sans-serif}
+label small{font:400 14px Roboto,sans-serif;color:var(--soft)}
+input,select,textarea{font:16px Roboto,sans-serif;color:var(--ink);background:var(--field);border:2px solid var(--line);border-radius:18px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:170px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:none}
+.err{color:var(--red);font-size:14px;min-height:0}
+.infos{background:var(--blue);color:#fff;border-radius:40px 40px 40px 8px;padding:36px}
+.infos h2{font:600 30px "Cormorant Garamond",Georgia,serif;font-style:italic}
+.infos p{margin:0 0 18px}
+.infos .l{display:block;font:500 14px Montserrat,sans-serif;color:#ffd1d6}
+.infos a{color:#fff}
+.wa{background:#fff;color:var(--blue)!important;width:100%}
+.wa:hover{background:#e6ecff}
+#pret{grid-column:1/-1;border-radius:28px;padding:26px;background:var(--mist)}
+#pret h2{font:600 28px "Cormorant Garamond",Georgia,serif;font-style:italic;color:light-dark(var(--blue),#b8c8ff)}
+#pret p{margin:0 0 14px}
+#pret .actions{display:flex;flex-wrap:wrap;gap:10px}
+#pret .addr{font-size:15px;color:var(--soft);margin:14px 0 0}
+.sec{background:transparent;border:2px solid var(--blue);color:light-dark(var(--blue),#fff)}
+.sec:hover{background:var(--blue);color:#fff}
+@media(max-width:820px){.grid{grid-template-columns:1fr}.infos{order:-1}form{grid-template-columns:1fr}}
+</style>
+<main class="contact">
+  <div class="wrap">
+    <h1>Écrire à Édition Cérébrale</h1>
+    <p class="intro">Une question sur nos livres, une proposition de manuscrit, une commande pour une librairie ou une demande de presse : choisissez l'objet de votre message et nous vous répondrons.</p>
+    <div class="grid">
+      <form id="form" novalidate>
+        <div class="f"><label for="nom">Nom</label><input id="nom" name="nom" autocomplete="name" required><span class="err" id="e-nom"></span></div>
+        <div class="f"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required><span class="err" id="e-email"></span></div>
+        <div class="f"><label for="tel">Téléphone <small>(facultatif)</small></label><input id="tel" name="tel" type="tel" autocomplete="tel"></div>
+        <div class="f"><label for="objet">Objet</label>
+          <select id="objet" name="objet">
+            <option value="question">Question générale</option>
+            <option value="manuscrit">Proposition de manuscrit</option>
+            <option value="commande">Commande libraire ou bibliothèque</option>
+            <option value="presse">Presse et événements</option>
+          </select></div>
+        <div class="f full"><label for="msg">Message</label><textarea id="msg" name="msg" required></textarea><span class="err" id="e-msg"></span></div>
+        <div class="f full"><button class="btn" type="submit">Préparer mon message</button></div>
+        <div id="pret" hidden>
+          <h2>Votre message est prêt</h2>
+          <p>Choisissez comment l'envoyer. Il s'ouvrira dans votre messagerie ou dans WhatsApp, où vous pourrez le relire avant de l'envoyer.</p>
+          <div class="actions">
+            <a class="btn" id="par-mail" href="#">Envoyer par e-mail</a>
+            <a class="btn sec" id="par-wa" href="#">Envoyer par WhatsApp</a>
+          </div>
+          <p class="addr">Si rien ne s'ouvre, écrivez directement à editioncerebrale@gmail.com.</p>
+        </div>
+      </form>
+      <aside class="infos">
+        <h2>Nos coordonnées</h2>
+        <p><span class="l">E-mail</span><a href="mailto:editioncerebrale@gmail.com">editioncerebrale@gmail.com</a></p>
+        <p><span class="l">Téléphone</span>+509 4039 0705</p>
+        <p><span class="l">Adresse</span>Haïti</p>
+        <a class="btn wa" href="https://wa.me/50940390705">Écrire sur WhatsApp</a>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<style>
+footer{background:var(--navy);color:#dbe3fa;padding:20px 0 28px;position:relative;margin-top:60px}
+footer::before{content:"";position:absolute;left:0;right:0;top:-59px;height:60px;background:var(--navy);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 60' preserveAspectRatio='none'%3E%3Cpath d='M0 60V30C240 0 480 0 720 26s480 30 720 0v34z'/%3E%3C/svg%3E") 0 0/100% 100%;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 60' preserveAspectRatio='none'%3E%3Cpath d='M0 60V30C240 0 480 0 720 26s480 30 720 0v34z'/%3E%3C/svg%3E") 0 0/100% 100%}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
+footer h3{font-size:16px;color:#fff}
+footer p{margin:0 0 6px}
+footer a{color:#fff}
+footer .bas{grid-column:1/-1;border-top:1px solid #2a3d80;padding-top:20px;font-size:14px;color:#9fb0e0}
+</style>
+<footer>
+  <div class="wrap">
+    <div><h3>Édition Cérébrale</h3><p>Maison d'édition haïtienne, basée en Haïti.</p></div>
+    <div><h3>Nous joindre</h3><p><a href="mailto:editioncerebrale@gmail.com">editioncerebrale@gmail.com</a></p><p>+509 4039 0705</p></div>
+    <div><h3>WhatsApp</h3><p><a href="https://wa.me/50940390705">Écrire sur WhatsApp</a></p></div>
+    <div class="bas">© 2026 Édition Cérébrale. Tous droits réservés.</div>
+  </div>
+</footer>
+
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const objets = {question:'Question générale', manuscrit:'Proposition de manuscrit', commande:'Commande libraire ou bibliothèque', presse:'Presse et événements'};
+  const choisir = () => { const h = location.hash.slice(1); if (objets[h]) $('objet').value = h; };
+  choisir(); addEventListener('hashchange', choisir);
+
+  $('form').addEventListener('submit', e => {
+    e.preventDefault();
+    const nom = $('nom').value.trim(), email = $('email').value.trim(), msg = $('msg').value.trim(), tel = $('tel').value.trim();
+    $('e-nom').textContent = nom ? '' : 'Indiquez votre nom.';
+    $('e-email').textContent = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? '' : 'Indiquez une adresse e-mail valide.';
+    $('e-msg').textContent = msg ? '' : 'Écrivez votre message.';
+    if (!nom || !msg || $('e-email').textContent) return;
+    const objet = objets[$('objet').value];
+    const corps = `${msg}\n\n— ${nom}\n${email}${tel ? '\n' + tel : ''}`;
+    $('par-mail').href = 'mailto:editioncerebrale@gmail.com?subject=' + encodeURIComponent(objet + ' — ' + nom) + '&body=' + encodeURIComponent(corps);
+    $('par-wa').href = 'https://wa.me/50940390705?text=' + encodeURIComponent(objet + '\n\n' + corps);
+    $('pret').hidden = false;
+    $('pret').scrollIntoView({block:'nearest'});
+  });
+}
+</script>
+</body>
+</html>
